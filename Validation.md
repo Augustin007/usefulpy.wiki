@@ -1,6 +1,9 @@
-Functions of usefulpy.validation
+The validation section is mostly about validating input and output. 
 
-FUNCTIONS:
+
+Note: it imports functions from collections and random, and imports datetime as a whole.
+
+Functions of usefulpy.validation:
 
     YesOrNo(Response)
         Check if a text is an affirmative or a negative
@@ -22,9 +25,6 @@ FUNCTIONS:
     
     getYesOrNo(Prompt='', beginning='', ending=None, Chastisement='\nYour input was invalid.\nPlease try again\n')
         Continue to repeat an input prompt until the prompt can be converted into a boolean value, this includes variations of Yes and No.
-    
-    getrandbits(k, /) method of random.Random instance
-        getrandbits(k) -> x.  Generates an int with k random bits.
     
     highbias(low, high)
         return a random integer from low to high, higher numbers have higher weights
@@ -61,9 +61,6 @@ FUNCTIONS:
     
     outerbias(low, high)
         return a random number from low to high, outermost numbers have higher weights
-    
-    random() method of random.Random instance
-        random() -> x in the interval [0, 1).
     
     rbool()
         return a random boolean value
