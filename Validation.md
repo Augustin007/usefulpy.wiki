@@ -1,6 +1,7 @@
 Functions of usefulpy.validation
 
-FUNCTIONS
+FUNCTIONS:
+
     YesOrNo(Response)
         Check if a text is an affirmative or a negative
     
